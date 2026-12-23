@@ -1,0 +1,60 @@
+# Private development and historical course submissions
+/.agents/
+/.aws/
+/.codex/
+/archive/
+/checkpoints.md
+/rules.md
+/mini-project-1.pdf
+*.zip
+*.tar.gz
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Python, notebooks, editors and operating systems
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Supplied observations, station metadata and generated data products
+/data/
+/portfolio/data/*
+!/portfolio/data/README.md
+/portfolio/*.csv
+!/portfolio/feature_order.csv
+/portfolio/outputs/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.npz
+*.npy
+
+# Keep aggregate research CSVs and figures referenced by the study.
+/portfolio/results/best_model_reproducible.csv
+/portfolio/figures/part3_*.png
+
+# Local notebook and report workflows
+*.ipynb
+/portfolio/reproduce.py
+/portfolio/report.py
+/portfolio/run_graph.sh

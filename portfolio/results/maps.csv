@@ -1,0 +1,4 @@
+Method,Station RMSE (ug/m3),Map RMSE (ug/m3),Pattern Correlation (r)
+Persistence Baseline,32.75,15.37,0.5804
+Part 1 Ridge Baseline,29.58,15.42,0.6046
+Part 2 Winning Ensemble,27.88,13.67,0.6277

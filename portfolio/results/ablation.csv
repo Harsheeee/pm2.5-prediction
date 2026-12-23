@@ -1,0 +1,7 @@
+Ablated Group,Description,Active Feats,Val RMSE,Delta RMSE,Val MAE,Decision
+G1,G1: Station Diurnal Profile & Lags (39 feats),91,27.9528,0.0776,15.7529,Strictly Retained (Earns Place)
+G2,G2: Multi-Scale Spatial Context & IDW (22 feats),108,27.9194,0.0441,15.7924,Strictly Retained (Earns Place)
+G3,G3: Robust Geographic Order Statistics (23 feats),107,27.9042,0.029,15.8155,Strictly Retained (Earns Place)
+G4,G4: Innovation-Correlation Peers (26 feats),104,28.0137,0.1384,15.906,Strictly Retained (Earns Place)
+G5,G5: Network Synoptic Airshed (8 feats),122,28.0631,0.1878,15.9447,Strictly Retained (Earns Place)
+G6,G6: Drift-Free Noon Baselines & Meteorology Proxies (12 feats),118,27.9321,0.0568,15.8201,Strictly Retained (Earns Place)
